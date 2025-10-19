@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keiemo | Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2c5b3f9b9.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #000;
+      color: #FFD700;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #FFD700;
+      margin-bottom: 20px;
+      object-fit: cover;
+      box-shadow: 0 0 20px #FFD70044;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    header p {
+      color: #ccc;
+      font-size: 1.2em;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(60px);
+      transition: all 1s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #FFD700;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .service {
+      background: #111;
+      border: 1px solid #FFD700;
+      border-radius: 10px;
+      padding: 20px;
+      width: 250px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px #FFD70033;
+    }
+
+    .service i {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #FFD700;
+    }
+
+    .portfolio {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .portfolio img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #FFD700;
+      transition: transform 0.3s;
+    }
+
+    .portfolio img:hover {
+      transform: scale(1.05);
+    }
+
+    form {
+      margin-top: 20px;
+    }
+
+    input, textarea {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #FFD700;
+      background: black;
+      color: #FFD700;
+      font-family: inherit;
+    }
+
+    button {
+      background-color: #FFD700;
+      color: black;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background-color: #e6c200;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      font-size: 0.9em;
+      color: #888;
+      border-top: 1px solid #222;
+    }
+
+    a {
+      color: #FFD700;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="profile.jpg" alt="Keiemo Profile Picture">
+    <h1>Keiemo</h1>
+    <p>Graphic Designer | AI Visual Creator</p>
+  </header>
+
+  <section id="services">
+    <h2><i class="fas fa-tools"></i> Services</h2>
+    <div class="services">
+      <div class="service">
+        <i class="fas fa-pen-nib"></i>
+        <h3>Logo Design</h3>
+        <p>Modern, bold and minimalistic logos that define your brand.</p>
+      </div>
+      <div class="service">
+        <i class="fas fa-th-large"></i>
+        <h3>Thumbnail Design</h3>
+        <p>Eye-catching thumbnails for YouTube and social media.</p>
+      </div>
+      <div class="service">
+        <i class="fas fa-bullhorn"></i>
+        <h3>Branding</h3>
+        <p>Helping you build a strong and consistent identity.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2><i class="fas fa-image"></i> Portfolio</h2>
+    <div class="portfolio">
+      <img src="work1.jpg" alt="Work 1">
+      <img src="work2.jpg" alt="Work 2">
+      <img src="work3.jpg" alt="Work 3">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2><i class="fas fa-envelope"></i> Contact</h2>
+    <form action="mailto:Kareiem8@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required><br>
+      <input type="email" name="email" placeholder="Your Email" required><br>
+      <textarea name="message" rows="4" placeholder="Your Message" required></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>Or reach me on <a href="https://www.instagram.com/keiemographix" target="_blank">Instagram</a></p>
+  </section>
+
+  <footer>
+    © 2025 Keiemo | Designed with passion 🎨
+  </footer>
+
+  <script>
+    // تأثير ظهور الأقسام أثناء التمرير
+    const sections = document.querySelectorAll("section");
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.2 });
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+
+</body>
+</html>
